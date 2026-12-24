@@ -1,0 +1,10 @@
+scripts/pc/fusee-launcher/
+*.bin
+backup/
+rawnand*
+BOOT[01]*
+prod.keys
+__pycache__/
+case/slide-simple/out/
+case/slide-simple/print/
+*.gcode

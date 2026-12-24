@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Reboot to Hekate
+Comment=Restart into the Hekate menu
+Exec=sh -c "\\$HOME/.local/bin/hekate"
+Icon=system-reboot
+Terminal=false
+Categories=System;

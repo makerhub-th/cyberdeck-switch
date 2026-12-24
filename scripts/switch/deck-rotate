@@ -1,0 +1,6 @@
+#!/bin/bash
+# Rotate screen + touch 180 deg for the MK-02 case. deck-rotate normal = undo
+M=${1:-inverted}
+kscreen-doctor output.DSI-0.rotation.$M >/dev/null 2>&1; sleep 1
+if [ "$M" = inverted ]; then xinput set-prop touchscreen "Coordinate Transformation Matrix" -1 0 1 0 -1 1 0 0 1
+else xinput set-prop touchscreen "Coordinate Transformation Matrix" 1 0 0 0 1 0 0 0 1; fi
